@@ -18,7 +18,7 @@ Experience Arm-Based Swinging Locomotion. But In Unreal.
 
 > ~~**Second Disclaimer.** This will not work on **listen-servers**.~~ This has now been fixed.
 
-- UE5 Is Now Supported!
+- UE5 Is Now Supported & Tested!
 
 ## How to Use
 
